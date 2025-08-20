@@ -1,0 +1,15 @@
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.deps.json
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.dll
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\bin\Debug\net9.0\CandidatosBusiness.pdb
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\bin\Debug\net9.0\CandidatosModel.dll
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\bin\Debug\net9.0\CandidatosModel.pdb
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.csproj.AssemblyReference.cache
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.AssemblyInfo.cs
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\Candidat.2A1847D4.Up2Date
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.dll
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\refint\CandidatosBusiness.dll
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\CandidatosBusiness.pdb
+C:\Users\labsfiap\Desktop\WebApi\CandidatosBusiness\obj\Debug\net9.0\ref\CandidatosBusiness.dll
